@@ -1,0 +1,27 @@
+{
+  "TABLETOP_ARTIFACTS": {
+    "Title": "Tabletop Artifacts Lib",
+    "Toolbar": {
+      "Title": "Tabletop Artifacts"
+    },
+    "Themes": {
+      "BrassAlchemy": "Brass Alchemy",
+      "CyberCrt": "Cyber CRT",
+      "ArcaneStone": "Arcane Stone",
+      "ParchmentCipher": "Parchment Cipher",
+      "RustedBoiler": "Rusted Boiler",
+      "ObsidianVault": "Obsidian Vault"
+    },
+    "Controls": {
+      "Close": "Close",
+      "Lock": "Lock",
+      "Unlock": "Unlock",
+      "Chromeless": "Chromeless Mode"
+    },
+    "Errors": {
+      "SocketNotReady": "Tabletop Artifacts socket is not ready yet.",
+      "MissingLibrary": "Tabletop Artifacts Lib is required and must be enabled.",
+      "NoActiveGM": "An active GM must be connected to synchronize live artifact state."
+    }
+  }
+}

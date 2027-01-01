@@ -1,0 +1,27 @@
+{
+  "TABLETOP_ARTIFACTS": {
+    "Title": "Tabletop Artifacts Lib",
+    "Toolbar": {
+      "Title": "Tabletop Artifacts"
+    },
+    "Themes": {
+      "BrassAlchemy": "เล่นแร่แปรธาตุทองเหลือง",
+      "CyberCrt": "ไซเบอร์ ซีอาร์ที",
+      "ArcaneStone": "ศิลาอาคม",
+      "ParchmentCipher": "รหัสกระดาษหนัง",
+      "RustedBoiler": "หม้อไอน้ำสนิมเขรอะ",
+      "ObsidianVault": "ห้องนิรภัยออบซิเดียน"
+    },
+    "Controls": {
+      "Close": "ปิด",
+      "Lock": "ล็อก",
+      "Unlock": "ปลดล็อก",
+      "Chromeless": "โหมดไร้กรอบหน้าต่าง"
+    },
+    "Errors": {
+      "SocketNotReady": "ซ็อกเก็ตของ Tabletop Artifacts ยังไม่พร้อมใช้งาน",
+      "MissingLibrary": "จำเป็นต้องเปิดใช้งานโมดูล Tabletop Artifacts Lib",
+      "NoActiveGM": "ต้องมี GM ออนไลน์อยู่เพื่อซิงก์สถานะแบบเรียลไทม์"
+    }
+  }
+}

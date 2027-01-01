@@ -1,0 +1,576 @@
+/* ============================================================================
+ * Tabletop Artifacts Lib — Shared --artifact-* Theme Tokens (31 Unified Themes)
+ * Generated from scripts/themes.js
+ * ========================================================================== */
+
+[data-artifact-theme] {
+  --artifact-primary: #d4a24c;
+  --artifact-accent: #f59e0b;
+  --artifact-surface: #1c1712;
+  --artifact-text: #f5ead6;
+  --artifact-border: #7c5a2b;
+  --artifact-surface-elevated: color-mix(in srgb, var(--artifact-surface) 82%, var(--artifact-text) 18%);
+  --artifact-surface-recessed: color-mix(in srgb, var(--artifact-surface) 88%, #000 12%);
+  --artifact-muted: color-mix(in srgb, var(--artifact-text) 65%, transparent);
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 10px;
+}
+
+[data-artifact-theme='parchment'],
+[data-artifact-theme='parchment-cipher'] {
+  --artifact-primary: #8c2f39;
+  --artifact-accent: #b45309;
+  --artifact-surface: #f4ead5;
+  --artifact-text: #2c2015;
+  --artifact-border: #a68b67;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: Georgia, 'Palatino Linotype', serif;
+  --artifact-radius: 8px;
+  --artifact-surface-elevated: #fbf5e6;
+  --artifact-surface-recessed: #e6d6b5;
+}
+
+[data-artifact-theme='brass-alchemy'] {
+  --artifact-primary: #d4a24c;
+  --artifact-accent: #f59e0b;
+  --artifact-surface: #1c1712;
+  --artifact-text: #f5ead6;
+  --artifact-border: #7c5a2b;
+  --artifact-font-display: Georgia, 'Palatino Linotype', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 10px;
+}
+
+[data-artifact-theme='arcane-stone'] {
+  --artifact-primary: #8b5cf6;
+  --artifact-accent: #38bdf8;
+  --artifact-surface: #141521;
+  --artifact-text: #e8e7f7;
+  --artifact-border: #46436b;
+  --artifact-font-display: 'Palatino Linotype', Georgia, serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 10px;
+}
+
+[data-artifact-theme='obsidian-vault'] {
+  --artifact-primary: #e11d48;
+  --artifact-accent: #fbbf24;
+  --artifact-surface: #0d0c12;
+  --artifact-text: #f3f1f5;
+  --artifact-border: #4b2334;
+  --artifact-font-display: Georgia, serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 10px;
+}
+
+[data-artifact-theme='tavern-wood'] {
+  --artifact-primary: #b45309;
+  --artifact-accent: #d97706;
+  --artifact-surface: #2b1b12;
+  --artifact-text: #f5e7d0;
+  --artifact-border: #6b4423;
+  --artifact-font-display: Georgia, 'Palatino Linotype', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #3a2619;
+  --artifact-surface-recessed: #1f130c;
+}
+
+[data-artifact-theme='specimen'] {
+  --artifact-primary: #d97706;
+  --artifact-accent: #f59e0b;
+  --artifact-surface: #1f1912;
+  --artifact-text: #efe2c6;
+  --artifact-border: #6b4f2b;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #2a2219;
+  --artifact-surface-recessed: #16110c;
+}
+
+[data-artifact-theme='wanted'] {
+  --artifact-primary: #92400e;
+  --artifact-accent: #b91c1c;
+  --artifact-surface: #efe0be;
+  --artifact-text: #291a0d;
+  --artifact-border: #78552b;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #f6ebd2;
+  --artifact-surface-recessed: #dec89b;
+}
+
+[data-artifact-theme='blueprint'] {
+  --artifact-primary: #38bdf8;
+  --artifact-accent: #0284c7;
+  --artifact-surface: #0f2942;
+  --artifact-text: #e0f2fe;
+  --artifact-border: #3b82b6;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #163859;
+  --artifact-surface-recessed: #0a1e33;
+}
+
+[data-artifact-theme='bestiary'] {
+  --artifact-primary: #991b1b;
+  --artifact-accent: #4d7c0f;
+  --artifact-surface: #ece4cc;
+  --artifact-text: #262118;
+  --artifact-border: #8c7d5c;
+  --artifact-font-display: Georgia, 'Palatino Linotype', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #f5efe0;
+  --artifact-surface-recessed: #dcd1b2;
+}
+
+[data-artifact-theme='tablet'] {
+  --artifact-primary: #a8a29e;
+  --artifact-accent: #d97706;
+  --artifact-surface: #292524;
+  --artifact-text: #e7e5e4;
+  --artifact-border: #57534e;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #36312f;
+  --artifact-surface-recessed: #1c1917;
+}
+
+[data-artifact-theme='pamphlet'] {
+  --artifact-primary: #b91c1c;
+  --artifact-accent: #a16207;
+  --artifact-surface: #f2ead7;
+  --artifact-text: #1f1b16;
+  --artifact-border: #78716c;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 2px;
+  --artifact-surface-elevated: #faf4e6;
+  --artifact-surface-recessed: #e2d6bc;
+}
+
+[data-artifact-theme='ledger'] {
+  --artifact-primary: #047857;
+  --artifact-accent: #b91c1c;
+  --artifact-surface: #f3efe2;
+  --artifact-text: #1f2924;
+  --artifact-border: #8b9b8e;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #faf7ee;
+  --artifact-surface-recessed: #e4decb;
+}
+
+[data-artifact-theme='cyber-crt'],
+[data-artifact-theme='crt'],
+[data-artifact-theme='netrunner-terminal'] {
+  --artifact-primary: #22c55e;
+  --artifact-accent: #06b6d4;
+  --artifact-surface: #09110d;
+  --artifact-text: #d1fae5;
+  --artifact-border: #1f6f46;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #0f1d16;
+  --artifact-surface-recessed: #040a07;
+}
+
+[data-artifact-theme='rusted-boiler'],
+[data-artifact-theme='weathered-metal'] {
+  --artifact-primary: #c25934;
+  --artifact-accent: #fb923c;
+  --artifact-surface: #1a1413;
+  --artifact-text: #efe2dc;
+  --artifact-border: #6b3b2c;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #261e1c;
+  --artifact-surface-recessed: #120d0c;
+}
+
+[data-artifact-theme='phone'] {
+  --artifact-primary: #3b82f6;
+  --artifact-accent: #60a5fa;
+  --artifact-surface: #0f172a;
+  --artifact-text: #f1f5f9;
+  --artifact-border: #334155;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 14px;
+  --artifact-surface-elevated: #1e293b;
+  --artifact-surface-recessed: #090f1d;
+}
+
+[data-artifact-theme='netlog'] {
+  --artifact-primary: #f43f5e;
+  --artifact-accent: #fb7185;
+  --artifact-surface: #12090d;
+  --artifact-text: #ffe4e6;
+  --artifact-border: #881337;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #1e0f16;
+  --artifact-surface-recessed: #0a0507;
+}
+
+[data-artifact-theme='holoboard'] {
+  --artifact-primary: #06b6d4;
+  --artifact-accent: #a855f7;
+  --artifact-surface: #071521;
+  --artifact-text: #e0f2fe;
+  --artifact-border: #0e7490;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 8px;
+  --artifact-surface-elevated: #0c2235;
+  --artifact-surface-recessed: #040d15;
+}
+
+[data-artifact-theme='memo'] {
+  --artifact-primary: #2563eb;
+  --artifact-accent: #475569;
+  --artifact-surface: #f8fafc;
+  --artifact-text: #0f172a;
+  --artifact-border: #cbd5e1;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #ffffff;
+  --artifact-surface-recessed: #e2e8f0;
+}
+
+[data-artifact-theme='laptop'] {
+  --artifact-primary: #6366f1;
+  --artifact-accent: #818cf8;
+  --artifact-surface: #11131a;
+  --artifact-text: #e2e8f0;
+  --artifact-border: #31374a;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 8px;
+  --artifact-surface-elevated: #1b1f2b;
+  --artifact-surface-recessed: #0a0c11;
+}
+
+[data-artifact-theme='cctv'] {
+  --artifact-primary: #ef4444;
+  --artifact-accent: #a3e635;
+  --artifact-surface: #0b0e0c;
+  --artifact-text: #d4d4d8;
+  --artifact-border: #3f3f46;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 2px;
+  --artifact-surface-elevated: #151a17;
+  --artifact-surface-recessed: #050706;
+}
+
+[data-artifact-theme='datashard'] {
+  --artifact-primary: #eab308;
+  --artifact-accent: #06b6d4;
+  --artifact-surface: #121210;
+  --artifact-text: #fef9c3;
+  --artifact-border: #713f12;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #1d1d19;
+  --artifact-surface-recessed: #090908;
+}
+
+[data-artifact-theme='contract'] {
+  --artifact-primary: #ec4899;
+  --artifact-accent: #f59e0b;
+  --artifact-surface: #141118;
+  --artifact-text: #f5f3ff;
+  --artifact-border: #6b21a8;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #201b27;
+  --artifact-surface-recessed: #0b090e;
+}
+
+[data-artifact-theme='pass'] {
+  --artifact-primary: #0d9488;
+  --artifact-accent: #f59e0b;
+  --artifact-surface: #f0fdfa;
+  --artifact-text: #134e4a;
+  --artifact-border: #5eead4;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 8px;
+  --artifact-surface-elevated: #ffffff;
+  --artifact-surface-recessed: #ccfbf1;
+}
+
+[data-artifact-theme='medical'] {
+  --artifact-primary: #0284c7;
+  --artifact-accent: #10b981;
+  --artifact-surface: #f0f9ff;
+  --artifact-text: #0c4a6e;
+  --artifact-border: #7dd3fc;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 6px;
+  --artifact-surface-elevated: #ffffff;
+  --artifact-surface-recessed: #e0f2fe;
+}
+
+[data-artifact-theme='evidence'],
+[data-artifact-theme='archival-dossier'] {
+  --artifact-primary: #991b1b;
+  --artifact-accent: #b45309;
+  --artifact-surface: #f1e5cb;
+  --artifact-text: #231b12;
+  --artifact-border: #9c835e;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #f8efe0;
+  --artifact-surface-recessed: #e2d1ae;
+}
+
+[data-artifact-theme='espionage-microfiche'] {
+  --artifact-primary: #cbd5e1;
+  --artifact-accent: #94a3b8;
+  --artifact-surface: #161b22;
+  --artifact-text: #e2e8f0;
+  --artifact-border: #475569;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 3px;
+  --artifact-surface-elevated: #1e2530;
+  --artifact-surface-recessed: #0f1318;
+}
+
+[data-artifact-theme='receipt'] {
+  --artifact-primary: #374151;
+  --artifact-accent: #6b7280;
+  --artifact-surface: #f9fafb;
+  --artifact-text: #111827;
+  --artifact-border: #d1d5db;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 2px;
+  --artifact-surface-elevated: #ffffff;
+  --artifact-surface-recessed: #f3f4f6;
+}
+
+[data-artifact-theme='newspaper'] {
+  --artifact-primary: #18181b;
+  --artifact-accent: #71717a;
+  --artifact-surface: #eae6dc;
+  --artifact-text: #18181b;
+  --artifact-border: #a19b8e;
+  --artifact-font-display: Georgia, 'Times New Roman', serif;
+  --artifact-font-body: Georgia, 'Times New Roman', serif;
+  --artifact-radius: 2px;
+  --artifact-surface-elevated: #f4f1ea;
+  --artifact-surface-recessed: #dcd6c8;
+}
+
+[data-artifact-theme='polaroid'] {
+  --artifact-primary: #27272a;
+  --artifact-accent: #d97706;
+  --artifact-surface: #fafaf9;
+  --artifact-text: #1c1917;
+  --artifact-border: #d6d3d1;
+  --artifact-font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #ffffff;
+  --artifact-surface-recessed: #e7e5e4;
+}
+
+[data-artifact-theme='postcard'] {
+  --artifact-primary: #be123c;
+  --artifact-accent: #1d4ed8;
+  --artifact-surface: #fdf6e7;
+  --artifact-text: #292524;
+  --artifact-border: #c7b299;
+  --artifact-font-display: Georgia, 'Palatino Linotype', serif;
+  --artifact-font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --artifact-radius: 4px;
+  --artifact-surface-elevated: #fffdf7;
+  --artifact-surface-recessed: #f1e4c9;
+}
+
+[data-artifact-theme='telegram'] {
+  --artifact-primary: #92400e;
+  --artifact-accent: #b45309;
+  --artifact-surface: #f5e6c4;
+  --artifact-text: #291f14;
+  --artifact-border: #a18150;
+  --artifact-font-display: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-font-body: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --artifact-radius: 3px;
+  --artifact-surface-elevated: #fcf2d9;
+  --artifact-surface-recessed: #e7d2a4;
+}
+
+/* ============================================================================
+ * Shared ArtifactPopoutShell Base & Chromeless Diegetic Window Mode
+ * ========================================================================== */
+
+.application.artifact-popout-shell[data-artifact-theme] {
+  border-color: var(--artifact-border);
+  color: var(--artifact-text);
+}
+
+.application.artifact-popout-shell[data-artifact-theme] .window-content {
+  background: var(--artifact-surface);
+  color: var(--artifact-text);
+}
+
+.application.artifact-popout-shell.is-chromeless {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.application.artifact-popout-shell.is-chromeless > .window-header {
+  display: none;
+}
+
+.application.artifact-popout-shell.is-chromeless > .window-content {
+  background: transparent;
+  border: none;
+  padding: 0;
+  overflow: visible;
+}
+
+.application.artifact-popout-shell.is-chromeless > .window-resize-handle {
+  opacity: 0.35;
+}
+
+/* ============================================================================
+ * Shared Floating Blurred-Glass Chromeless Popout Frame
+ * Used by Diegetic Handout Studio, Puzzle Forge, and other Tabletop Artifacts
+ * ========================================================================== */
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-frame {
+  display: flex;
+  flex-direction: column;
+  max-width: min(92vw, 900px);
+  max-height: 92vh;
+  margin: 0;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--artifact-border, rgba(255, 255, 255, 0.2)) 55%, rgba(255, 255, 255, 0.16));
+  background: rgba(12, 13, 18, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(0, 0, 0, 0.45);
+  box-sizing: border-box;
+  animation: artifact-chromeless-in 140ms ease-out;
+}
+
+@keyframes artifact-chromeless-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+  padding: 0 2px 8px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+  box-sizing: border-box;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-header.is-dragging {
+  cursor: grabbing;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(244, 244, 245, 0.92);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-left: 4px;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-spacer {
+  flex: 1 1 auto;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(20, 22, 30, 0.85);
+  color: #f4f4f5;
+  font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-btn:hover {
+  background: rgba(36, 38, 50, 0.96);
+  border-color: var(--artifact-accent, rgba(245, 158, 11, 0.75));
+  color: var(--artifact-primary, #fde68a);
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-btn--close {
+  width: 28px;
+  padding: 0;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-btn--danger:hover {
+  border-color: rgba(244, 63, 94, 0.8);
+  color: #fecdd3;
+}
+
+.application.artifact-popout-shell.is-chromeless .artifact-chromeless-body {
+  position: relative;
+  max-width: min(90vw, 876px);
+  max-height: calc(90vh - 54px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 6px;
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
+}
